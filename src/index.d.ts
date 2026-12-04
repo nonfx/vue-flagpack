@@ -2,9 +2,10 @@ import { App, Plugin } from 'vue'
 import { DefineComponent } from 'vue'
 
 export interface FlagProps {
-  size?: 's' | 'm' | 'l'
+  size?: 'small' | 'medium' | 'large'
   code?: string
   hasDropShadow?: boolean
+  shape?: 'rect' | 'circle'
   hasBorder?: boolean
   hasBorderRadius?: boolean
   gradient?: 'top-down' | 'real-linear' | 'real-circular'

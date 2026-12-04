@@ -8,6 +8,7 @@ interface Props {
   size?: 'small' | 'medium' | 'large'
   code?: string
   hasDropShadow?: boolean
+  shape?: 'rect' | 'circle'
   hasBorder?: boolean
   hasBorderRadius?: boolean
   gradient?: 'top-down' | 'real-linear' | 'real-circular'
@@ -16,6 +17,7 @@ interface Props {
 
 const props = withDefaults(defineProps<Props>(), {
   size: 'medium',
+  shape: 'rect',
   code: 'NL',
   hasDropShadow: false,
   hasBorder: true,
@@ -28,10 +30,11 @@ const props = withDefaults(defineProps<Props>(), {
 const FlagComponent = computed(() => {
   try {
     // Step 1: Resolve any flag aliases (e.g., 'Earth', 'Globe', 'Global' -> '001')
-    const resolvedCode = resolveFlagAlias(props.code) || props.code
+    const normalizedCode = props.code.trim().toUpperCase()
+    const resolvedCode = resolveFlagAlias(normalizedCode) || normalizedCode
     
     // Step 2: Convert any ISO format (alpha2, alpha3, numeric) to alpha2 (2-letter code)
-    const countryCode = (isoToAlpha2(resolvedCode) || resolvedCode).toUpperCase().trim()
+    const countryCode = isoToAlpha2(resolvedCode) || resolvedCode
     
     // Step 3: Sanitize code for JavaScript identifier (replace hyphens, spaces, dots with underscores)
     const sanitizedCode = countryCode.replace(/[-\s.]/g, '_')
@@ -58,11 +61,7 @@ const FlagComponent = computed(() => {
   <component
     v-if="FlagComponent"
     :is="FlagComponent"
-    :has-border="hasBorder"
-    :has-border-radius="hasBorderRadius"
-    :has-drop-shadow="hasDropShadow"
-    :gradient="gradient"
-    :class-name="className"
+    v-bind="{ shape, hasBorder, hasBorderRadius, hasDropShadow, gradient, className }"
   />
   <div v-else class="flag-error">
     <!-- Fallback for missing flag -->

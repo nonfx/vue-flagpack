@@ -12,6 +12,7 @@
     "declaration": true,
     "declarationDir": "./dist",
     "outDir": "./dist",
+    "rootDir": "./src",
     "baseUrl": ".",
     "paths": {
       "@/*": ["src/*"]

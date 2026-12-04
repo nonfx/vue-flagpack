@@ -1,0 +1,27 @@
+name: Publish Flagpack
+on:
+  release:
+    types: [published]
+permissions:
+  contents: read
+  packages: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: https://npm.pkg.github.com
+          scope: '@nonfx'
+      - name: Check release version
+        env:
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+        run: node --input-type=module -e "import p from './package.json' with { type:'json' }; if ('v' + p.version !== process.env.RELEASE_TAG) process.exit(1)"
+      - run: npm ci
+      - run: npm run build
+      - run: node --test test-circle.mjs
+      - run: npm publish --ignore-scripts
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

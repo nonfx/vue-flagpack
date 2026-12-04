@@ -23,6 +23,8 @@ export const FLAG_ALIASES: FlagAliasMap = {
   // Other specific aliases
   'UK': 'GB',
   'EUROPE': 'Europe',
+  'NORTH AMERICA': 'North America',
+  'NORTH_AMERICA': 'North America',
 };
 
 /**

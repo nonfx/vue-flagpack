@@ -1,15 +1,15 @@
 {
   "name": "@nonfx/vue-flagpack",
   "description": "Gorgeous flag components for your Vue 3 and Nuxt 3 project with tree-shaking support.",
-  "version": "3.3.6",
+  "version": "3.4.0",
   "type": "module",
   "author": "Yummygum <info@yummygum.com> (https://yummygum.com)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Yummygum/vue-flagpack.git"
+    "url": "git+https://github.com/nonfx/vue-flagpack.git"
   },
   "publishConfig": {
-    "access": "public"
+    "registry": "https://npm.pkg.github.com"
   },
   "keywords": [
     "vue",
@@ -46,11 +46,12 @@
       "types": "./dist/esm/flags/*.d.ts",
       "import": "./dist/esm/flags/*.js",
       "require": "./dist/cjs/flags/*.js"
-    }
+    },
+    "./circles/*": "./dist/circles/*"
   },
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Yummygum/vue-flagpack/issues"
+    "url": "https://github.com/nonfx/vue-flagpack/issues"
   },
   "homepage": "https://flagpack.xyz",
   "scripts": {
@@ -67,7 +68,8 @@
     "test:app:quick": "cd test && npm run dev",
     "test:app:watch": "run-s prebuild test:app:watch:parallel",
     "test:app:watch:parallel": "run-p dev test:app:dev",
-    "test:app:dev": "cd test && npm install && npm run dev"
+    "test:app:dev": "cd test && npm install && npm run dev",
+    "postbuild": "node scripts/export-circle-images.mjs"
   },
   "browserslist": [
     "> 1%",

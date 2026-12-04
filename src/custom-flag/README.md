@@ -113,3 +113,9 @@ Or import specific sizes:
 import { Flag001Small, Flag001Medium, Flag001Large } from '@nonfx/vue-flagpack/flags';
 </script>
 ```
+
+## U.S. state flags
+
+Use a subdivision code such as `US-RI` or `US-TX`. These 32 × 24 SVGs redraw the current state flags with flat colours. Seals retain identifying symbols at icon sizes. The rectangular and circular shapes share the same drawing.
+
+The source reference is Flagpedia’s public-domain U.S. state SVG collection, based on Wikimedia Commons. Each subdivision maps to its lowercase postal code in the source archive. [Source and licensing](https://flagpedia.net/us-states/download) · [Source SVGs](https://flagcdn.com/us-svg.zip)

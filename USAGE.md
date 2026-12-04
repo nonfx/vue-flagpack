@@ -467,3 +467,14 @@ All these are equivalent:
 - [Flag Index](https://flagpack.xyz/docs/flag-index/)
 - [GitHub](https://github.com/nonfx/vue-flagpack)
 - [npm Package](https://www.npmjs.com/package/@nonfx/vue-flagpack)
+
+### Circular flags
+
+Pass `shape="circle"` to a flag. The diameter follows the requested size. The circle uses the large artwork and keeps the inset border when enabled. Flags with a canton or a hoist device use a left-aligned crop. The default shape is `rect`.
+
+```vue
+<Flag code="US" size="medium" shape="circle" />
+<Flag code="US-RI" size="small" shape="circle" />
+```
+
+For an image URL, use the same artwork and crop from `@nonfx/vue-flagpack/circles/US.svg` (or another country or subdivision code). These SVGs include the circular clip and inset border.
