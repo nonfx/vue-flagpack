@@ -1,0 +1,71 @@
+name: Publish Flagpack release candidate
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Full commit SHA to build
+        required: true
+      version:
+        description: Release candidate version (for example 3.4.0-rc.1)
+        required: true
+
+permissions: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Validate source and version
+        env:
+          SOURCE: ${{ inputs.source }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          [[ "$SOURCE" =~ ^[0-9a-f]{40}$ ]]
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+-rc\.[1-9][0-9]*$ ]]
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.source }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Set package version
+        env:
+          SOURCE: ${{ inputs.source }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$SOURCE"
+          test "$(node -p 'require("./package.json").version')" = "${VERSION%-rc.*}"
+          npm version "$VERSION" --no-git-tag-version --ignore-scripts
+      - run: npm ci
+      - run: npm run build
+      - run: node --test test-circle.mjs
+      - name: Pack the tested build
+        run: |
+          mkdir package-output
+          npm pack --ignore-scripts --pack-destination package-output --silent
+      - uses: actions/upload-artifact@v4
+        with:
+          name: npm-package
+          path: package-output/*.tgz
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      packages: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: npm-package
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: https://npm.pkg.github.com
+          scope: '@nonfx'
+      - name: Publish to GitHub Packages
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm publish ./*.tgz --registry=https://npm.pkg.github.com --tag rc --ignore-scripts
