@@ -8,12 +8,15 @@ const output = join(root, 'dist/circles');
 await mkdir(output, { recursive: true });
 
 // Custom flags take precedence over core artwork, as in the component build.
-const sources = new Map();
-for (const directory of ['node_modules/flagpack-core/lib/flags/l', 'src/custom-flag']) {
-  const path = join(root, directory);
-  for (const file of await readdir(path)) {
-    if (file.endsWith('.svg')) sources.set(file, join(path, file));
-  }
+const countries = JSON.parse(await readFile(join(root, 'src/countryCodeList.json'), 'utf8'));
+const core = join(root, 'node_modules/flagpack-core/lib/flags/l');
+const canonical = new Set(countries.map(country => country.alpha2 + '.svg'));
+const sources = new Map((await readdir(core))
+  .filter(file => canonical.has(file))
+  .map(file => [file, join(core, file)]));
+const custom = join(root, 'src/custom-flag');
+for (const file of await readdir(custom)) {
+  if (file.endsWith('.svg')) sources.set(file, join(custom, file));
 }
 
 for (const [file, path] of sources) {
