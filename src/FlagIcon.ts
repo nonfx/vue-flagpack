@@ -1,4 +1,5 @@
 import { type FunctionalComponent, h } from 'vue';
+import { circleCrop } from './circleCrop';
 import { SIZE_CONFIG } from './sizeConfig';
 import type { FlagProps } from './types';
 import type { FlagIconProps } from './createFlagComponent';
@@ -7,6 +8,7 @@ const FlagIcon: FunctionalComponent<FlagProps & FlagIconProps> = ({
   svgContent,
   code,
   size = 'medium',
+  shape = 'rect',
   hasBorder = true,
   hasBorderRadius = true,
   hasDropShadow = false,
@@ -16,18 +18,19 @@ const FlagIcon: FunctionalComponent<FlagProps & FlagIconProps> = ({
 }) => {
   const config = SIZE_CONFIG[size];
 
+  const isCircle = shape === 'circle';
+  const radius = isCircle ? '50%' : hasBorderRadius ? `${config.borderRadius}px` : '0';
+
   const styles: Record<string, string> = {
     display: 'inline-block',
     overflow: 'hidden',
     position: 'relative',
     boxSizing: 'border-box',
     width: `${config.width}px`,
-    height: `${config.height}px`,
+    height: `${isCircle ? config.width : config.height}px`,
   };
 
-  if (hasBorderRadius) {
-    styles.borderRadius = `${config.borderRadius}px`;
-  }
+  styles.borderRadius = radius;
 
   if (hasDropShadow) {
     styles.boxShadow = config.dropShadow;
@@ -40,7 +43,7 @@ const FlagIcon: FunctionalComponent<FlagProps & FlagIconProps> = ({
   // Insert style attributes into the SVG tag with unique identifier
   const processedSvgContent = svgContent.replace(
     /<svg([^>]*)>/,
-    `<svg$1 class="${uniqueId}-svg" style="display:block;width:100%;height:100%;max-width:100%;max-height:100%">`
+    (_, attributes: string) => `<svg${isCircle ? circleCrop(attributes, code) : attributes} class="${uniqueId}-svg" style="display:block;width:100%;height:100%;max-width:100%;max-height:100%">`
   );
 
   // Create inner wrapper for SVG with scoped styles
@@ -75,7 +78,7 @@ const FlagIcon: FunctionalComponent<FlagProps & FlagIconProps> = ({
           border: '1px solid rgba(0, 0, 0, 0.5)',
           boxSizing: 'border-box',
           pointerEvents: 'none',
-          borderRadius: hasBorderRadius ? `${config.borderRadius}px` : '0',
+          borderRadius: radius,
         },
       })
     );
@@ -109,7 +112,7 @@ const FlagIcon: FunctionalComponent<FlagProps & FlagIconProps> = ({
           boxSizing: 'border-box',
           backgroundImage: gradientStyle,
           pointerEvents: 'none',
-          borderRadius: hasBorderRadius ? `${config.borderRadius}px` : '0',
+          borderRadius: radius,
         },
       })
     );

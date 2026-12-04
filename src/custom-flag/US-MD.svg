@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 24" fill="none">
+  <rect x="0" y="0" width="32" height="24" fill="#F9C600"/>
+  <rect x="0.0" y="0" width="2.66" height="12" fill="#202735"/>
+  <rect x="5.33" y="0" width="2.66" height="12" fill="#202735"/>
+  <rect x="10.66" y="0" width="2.66" height="12" fill="#202735"/>
+  <g transform="translate(0 0) scale(1)">
+  <path fill="#202735" d="M0 1l16 8v3L0 4Z"/>
+  </g>
+  <rect x="16.0" y="12" width="2.66" height="12" fill="#202735"/>
+  <rect x="21.33" y="12" width="2.66" height="12" fill="#202735"/>
+  <rect x="26.66" y="12" width="2.66" height="12" fill="#202735"/>
+  <g transform="translate(16 12) scale(1)">
+  <path fill="#202735" d="M0 1l16 8v3L0 4Z"/>
+  </g>
+  <rect x="16" y="0" width="16" height="12" fill="#F7FCFF"/>
+  <rect x="21.5" y="0" width="10.5" height="7.6" fill="#E31D1C"/>
+  <rect x="16" y="7.6" width="5.5" height="4.4" fill="#E31D1C"/>
+  <defs>
+  <clipPath id="cross16">
+  <rect x="21.5" y="0" width="10.5" height="7.6" fill="#F7FCFF"/>
+  <rect x="16" y="7.6" width="5.5" height="4.4" fill="#F7FCFF"/>
+  </clipPath>
+  </defs>
+  <g color="#E31D1C">
+  <g transform="translate(21.5 7.6) scale(1)">
+  <g transform="rotate(0)">
+  <rect x="-0.48" y="-3.05" width="0.96" height="3.25" fill="currentColor"/>
+  <circle cx="0" cy="-3.45" r="0.72" fill="currentColor"/>
+  <circle cx="-0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  <circle cx="0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  </g>
+  <g transform="rotate(90)">
+  <rect x="-0.48" y="-3.05" width="0.96" height="3.25" fill="currentColor"/>
+  <circle cx="0" cy="-3.45" r="0.72" fill="currentColor"/>
+  <circle cx="-0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  <circle cx="0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  </g>
+  <g transform="rotate(180)">
+  <rect x="-0.48" y="-3.05" width="0.96" height="3.25" fill="currentColor"/>
+  <circle cx="0" cy="-3.45" r="0.72" fill="currentColor"/>
+  <circle cx="-0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  <circle cx="0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  </g>
+  <g transform="rotate(270)">
+  <rect x="-0.48" y="-3.05" width="0.96" height="3.25" fill="currentColor"/>
+  <circle cx="0" cy="-3.45" r="0.72" fill="currentColor"/>
+  <circle cx="-0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  <circle cx="0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  </g>
+  </g>
+  </g>
+  <g color="#F7FCFF" clip-path="url(#cross16)">
+  <g transform="translate(21.5 7.6) scale(1)">
+  <g transform="rotate(0)">
+  <rect x="-0.48" y="-3.05" width="0.96" height="3.25" fill="currentColor"/>
+  <circle cx="0" cy="-3.45" r="0.72" fill="currentColor"/>
+  <circle cx="-0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  <circle cx="0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  </g>
+  <g transform="rotate(90)">
+  <rect x="-0.48" y="-3.05" width="0.96" height="3.25" fill="currentColor"/>
+  <circle cx="0" cy="-3.45" r="0.72" fill="currentColor"/>
+  <circle cx="-0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  <circle cx="0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  </g>
+  <g transform="rotate(180)">
+  <rect x="-0.48" y="-3.05" width="0.96" height="3.25" fill="currentColor"/>
+  <circle cx="0" cy="-3.45" r="0.72" fill="currentColor"/>
+  <circle cx="-0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  <circle cx="0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  </g>
+  <g transform="rotate(270)">
+  <rect x="-0.48" y="-3.05" width="0.96" height="3.25" fill="currentColor"/>
+  <circle cx="0" cy="-3.45" r="0.72" fill="currentColor"/>
+  <circle cx="-0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  <circle cx="0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  </g>
+  </g>
+  </g>
+  <rect x="0" y="12" width="16" height="12" fill="#F7FCFF"/>
+  <rect x="10.5" y="12" width="5.5" height="4.399999999999999" fill="#E31D1C"/>
+  <rect x="0" y="16.4" width="10.5" height="7.600000000000001" fill="#E31D1C"/>
+  <defs>
+  <clipPath id="cross0">
+  <rect x="10.5" y="12" width="5.5" height="4.399999999999999" fill="#F7FCFF"/>
+  <rect x="0" y="16.4" width="10.5" height="7.600000000000001" fill="#F7FCFF"/>
+  </clipPath>
+  </defs>
+  <g color="#E31D1C">
+  <g transform="translate(10.5 16.4) scale(1)">
+  <g transform="rotate(0)">
+  <rect x="-0.48" y="-3.05" width="0.96" height="3.25" fill="currentColor"/>
+  <circle cx="0" cy="-3.45" r="0.72" fill="currentColor"/>
+  <circle cx="-0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  <circle cx="0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  </g>
+  <g transform="rotate(90)">
+  <rect x="-0.48" y="-3.05" width="0.96" height="3.25" fill="currentColor"/>
+  <circle cx="0" cy="-3.45" r="0.72" fill="currentColor"/>
+  <circle cx="-0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  <circle cx="0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  </g>
+  <g transform="rotate(180)">
+  <rect x="-0.48" y="-3.05" width="0.96" height="3.25" fill="currentColor"/>
+  <circle cx="0" cy="-3.45" r="0.72" fill="currentColor"/>
+  <circle cx="-0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  <circle cx="0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  </g>
+  <g transform="rotate(270)">
+  <rect x="-0.48" y="-3.05" width="0.96" height="3.25" fill="currentColor"/>
+  <circle cx="0" cy="-3.45" r="0.72" fill="currentColor"/>
+  <circle cx="-0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  <circle cx="0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  </g>
+  </g>
+  </g>
+  <g color="#F7FCFF" clip-path="url(#cross0)">
+  <g transform="translate(10.5 16.4) scale(1)">
+  <g transform="rotate(0)">
+  <rect x="-0.48" y="-3.05" width="0.96" height="3.25" fill="currentColor"/>
+  <circle cx="0" cy="-3.45" r="0.72" fill="currentColor"/>
+  <circle cx="-0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  <circle cx="0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  </g>
+  <g transform="rotate(90)">
+  <rect x="-0.48" y="-3.05" width="0.96" height="3.25" fill="currentColor"/>
+  <circle cx="0" cy="-3.45" r="0.72" fill="currentColor"/>
+  <circle cx="-0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  <circle cx="0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  </g>
+  <g transform="rotate(180)">
+  <rect x="-0.48" y="-3.05" width="0.96" height="3.25" fill="currentColor"/>
+  <circle cx="0" cy="-3.45" r="0.72" fill="currentColor"/>
+  <circle cx="-0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  <circle cx="0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  </g>
+  <g transform="rotate(270)">
+  <rect x="-0.48" y="-3.05" width="0.96" height="3.25" fill="currentColor"/>
+  <circle cx="0" cy="-3.45" r="0.72" fill="currentColor"/>
+  <circle cx="-0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  <circle cx="0.7" cy="-2.85" r="0.62" fill="currentColor"/>
+  </g>
+  </g>
+  </g>
+</svg>

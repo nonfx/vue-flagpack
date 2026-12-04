@@ -97,8 +97,8 @@ const svgMedium = \`${components.medium}\`;
 
 const svgLarge = \`${components.large}\`;
 
-export const Flag${sanitizedCode}Small = createFlagComponent('${code}', 'small', svgSmall);
-export const Flag${sanitizedCode}Medium = createFlagComponent('${code}', 'medium', svgMedium);
+export const Flag${sanitizedCode}Small = createFlagComponent('${code}', 'small', svgSmall, svgLarge);
+export const Flag${sanitizedCode}Medium = createFlagComponent('${code}', 'medium', svgMedium, svgLarge);
 export const Flag${sanitizedCode}Large = createFlagComponent('${code}', 'large', svgLarge);
 
 export default Flag${sanitizedCode}Medium;

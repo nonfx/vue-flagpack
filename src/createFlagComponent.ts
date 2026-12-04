@@ -4,6 +4,7 @@ import FlagIcon from './FlagIcon';
 import type { FlagProps } from './types';
 
 export interface FlagComponentProps {
+  shape?: 'rect' | 'circle';
   hasBorder?: boolean;
   hasBorderRadius?: boolean;
   hasDropShadow?: boolean;
@@ -27,12 +28,13 @@ export interface FlagIconProps {
 const createFlagComponent = (
   code: string,
   size: 'small' | 'medium' | 'large',
-  svgContent: string
+  svgContent: string,
+  circleSvgContent: string = svgContent
 ): FunctionalComponent<FlagProps> => (props, { slots, attrs }) =>
   h(
     FlagIcon,
     {
-      svgContent,
+      svgContent: props.shape === 'circle' ? circleSvgContent : svgContent,
       code,
       size,
       ...attrs,

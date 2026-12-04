@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 24" fill="none">
+  <rect x="0" y="0" width="32" height="24" fill="#F9C600"/>
+  <circle cx="16" cy="12" r="2.5" fill="#E31D1C"/>
+  <g transform="rotate(0 16 12)">
+  <path d="M14.5 9v-3.4" fill="none" stroke="#E31D1C" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M15.5 9v-4.6" fill="none" stroke="#E31D1C" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M16.5 9v-4.6" fill="none" stroke="#E31D1C" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M17.5 9v-3.4" fill="none" stroke="#E31D1C" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(90 16 12)">
+  <path d="M14.5 9v-3.4" fill="none" stroke="#E31D1C" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M15.5 9v-4.6" fill="none" stroke="#E31D1C" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M16.5 9v-4.6" fill="none" stroke="#E31D1C" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M17.5 9v-3.4" fill="none" stroke="#E31D1C" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(180 16 12)">
+  <path d="M14.5 9v-3.4" fill="none" stroke="#E31D1C" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M15.5 9v-4.6" fill="none" stroke="#E31D1C" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M16.5 9v-4.6" fill="none" stroke="#E31D1C" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M17.5 9v-3.4" fill="none" stroke="#E31D1C" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(270 16 12)">
+  <path d="M14.5 9v-3.4" fill="none" stroke="#E31D1C" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M15.5 9v-4.6" fill="none" stroke="#E31D1C" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M16.5 9v-4.6" fill="none" stroke="#E31D1C" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M17.5 9v-3.4" fill="none" stroke="#E31D1C" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>
